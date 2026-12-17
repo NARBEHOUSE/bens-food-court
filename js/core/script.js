@@ -21,9 +21,9 @@
  *  still match the hash of the words it was made from.
  */
 (function (root, factory) {
-  if (typeof module === 'object' && module.exports) module.exports = factory(require('./words.js'), require('./cast.js'));
-  else (root.BB = root.BB || {}).script = factory(root.BB.words, root.BB.cast);
-})(typeof window === 'undefined' ? globalThis : window, function (W, CAST) {
+  if (typeof module === 'object' && module.exports) module.exports = factory(require('./words.js'), require('./cast.js'), require('./orders.js'), require('./line.js'));
+  else (root.BB = root.BB || {}).script = factory(root.BB.words, root.BB.cast, root.BB.orders, root.BB.line);
+})(typeof window === 'undefined' ? globalThis : window, function (W, CAST, O, L) {
   'use strict';
 
   /* ── the moments (spec 5.5) ─────────────────────────────────────────────── */
@@ -398,47 +398,40 @@
     const T = /^tutorial\.warn\./.test(line.moment) ? tutorialReach(pack) : null;
     if (!T) return all;
     const kind = line.moment.slice('tutorial.warn.'.length);
-    // Narrower still where the warning can only be about the ticket itself: what she said no to (extra), what is on it
-    // (missing), the ticket's own pick (pick), the tutorial's one gross-out (gross, grossSkip).
-    const ingsFor = { extra: T.held, missing: T.wanted, gross: T.grossIng, grossSkip: T.grossIng }[kind];
-    const only = (set, v) => !set || (!set.size && kind !== 'extra') || set.has(v);   // nothing held: no 'she said no' to say
-    return all.filter(v => (v.ing === undefined || (T.ings.has(v.ing) && only(ingsFor, v.ing))) &&
-      (v.slot === undefined || (T.slots.has(v.slot) && (kind !== 'pick' || !T.picked[v.slot] || T.picked[v.slot].has(v.want)))) &&
-      (v.of === undefined || T.of.has(v.of)) && (v.slot !== undefined || v.of !== undefined || v.ing !== undefined || typeof v.want !== 'string' ||
-        T.wants.has(v.want)));
+    const ings = { extra: T.held, unasked: T.unasked, missing: T.wanted, gross: T.grossIng, grossSkip: T.grossIng }[kind] || T.ings;
+    return all.filter(v => {
+      if (v.ing !== undefined) return ings.has(v.ing);
+      if (v.slot !== undefined) return T.picked.has(v.slot) && (kind !== 'pick' || v.want === undefined || T.picked.get(v.slot).has(v.want));
+      if (v.of !== undefined && !T.of.has(v.of)) return false;
+      return typeof v.want !== 'string' || T.wants.has(v.want);
+    });
   }
-  /** What the tutorial's order runs through: the Add steps' ingredients, the picked slots and `of`s, and every stage or
-   *  one-of value its steps can want. null with no tutorial. */
+  /** Build the same fixed ticket as shift.next. A recipe's own picks (e.g. latte or burrito)
+   *  decide which steps run, even when the tutorial doesn't override them in `set`. */
   function tutorialReach(pack) {
     const T = pack && pack.tutorial;
     if (!T || !Array.isArray(T.items)) return null;
-    const out = { ings: new Set(), slots: new Set(), of: new Set(), wants: new Set(), held: new Set(), wanted: new Set(), grossIng: new Set(), picked: {} };
-    const sets = pack.stageSets || {};
-    const who = ((pack.regulars || []).find(c => c.id === T.customer) || {});
+    const out = { ings: new Set(), of: new Set(), wants: new Set(), held: new Set(), unasked: new Set(), wanted: new Set(), grossIng: new Set(), picked: new Map() };
+    const state = { rng: 1 };
     if (T.gross && T.gross.ing) out.grossIng.add(T.gross.ing);
     for (const t of T.items) {
       if (!pack.recipes[t.recipe]) continue;
-      const holds = (t.hold || []).concat(t.holds || [], who.dislikes || []);
-      holds.forEach(i => out.held.add(i));
-      ((pack.recipes[t.recipe].item || {}).parts || []).map(p => p.ing).concat(t.add || [], t.adds || [])
-        .forEach(i => { if (typeof i === 'string' && !holds.includes(i)) out.wanted.add(i); });
-      Object.entries(Object.assign({}, t.set || {}, t.picks || {})).forEach(([k, v]) => {
-        if ((pack.slots || {})[k]) (out.picked[k] = out.picked[k] || new Set()).add(v);
-      });
-      const spec = { recipe: t.recipe, parts: [], picks: Object.assign({}, t.set || {}, t.picks || {}) };
-      for (const { step } of W.lineSteps(pack, spec)) {
-        if (step.kind === 'add') out.ings.add(step.ing);
-        if (step.kind === 'pick' && step.slot !== undefined) out.slots.add(step.slot);
-        if (step.kind === 'pick' && step.of) out.of.add(step.of);
-        if (step.kind === 'pick' && step.from) step.from.forEach(v => out.wants.add(v));
-        if (step.kind === 'cook') {
-          const I = step.ing && pack.ingredients[step.ing];
-          const set = sets[step.stages] || (I && sets[I.stages]);
-          ((set && set.choose) || []).forEach(v => out.wants.add(v));
+      const spec = O.fixed(pack, state, t);
+      for (const { sid, n, step } of W.lineSteps(pack, spec)) {
+        const want = L.expected(pack, { spec }, sid, n);
+        if (want === null) continue;
+        if (step.kind === 'add') {
+          out.ings.add(step.ing);
+          const group = want ? out.wanted : spec.holds.includes(step.ing) ? out.held : out.unasked;
+          group.add(step.ing);
+        } else if (step.kind === 'pick' && step.slot !== undefined) {
+          if (!out.picked.has(step.slot)) out.picked.set(step.slot, new Set());
+          for (const value of [].concat(want)) out.picked.get(step.slot).add(value);
+        } else {
+          if (step.of) out.of.add(step.of);
+          out.wants.add(want);
         }
       }
-      // An Add's cookable (the diner's patty) cooks on its own set.
-      for (const ing of out.ings) { const I = pack.ingredients[ing]; if (I && I.stages && sets[I.stages]) (sets[I.stages].choose || []).forEach(v => out.wants.add(v)); }
     }
     return out;
   }

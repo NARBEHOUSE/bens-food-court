@@ -1199,6 +1199,14 @@
   "file": "mitch/burrito__mistake.pick.1.sauce.noSauce.mp3",
   "hash": "78bdad6a"
  },
+ "mitch/burrito:mistake.pick.1.shell.hardShell": {
+  "file": "mitch/burrito__mistake.pick.1.shell.hardShell.mp3",
+  "hash": "a349eb0a"
+ },
+ "mitch/burrito:mistake.pick.1.shell.softShell": {
+  "file": "mitch/burrito__mistake.pick.1.shell.softShell.mp3",
+  "hash": "0630a591"
+ },
  "mitch/burrito:mistake.pick.1.style.bowl": {
   "file": "mitch/burrito__mistake.pick.1.style.bowl.mp3",
   "hash": "4cd83cfc"
@@ -1301,7 +1309,7 @@
  },
  "mitch/burrito:shift.start.4": {
   "file": "mitch/burrito__shift.start.4.mp3",
-  "hash": "26a3a515"
+  "hash": "5fdb3c4b"
  },
  "mitch/burrito:shift.start.5": {
   "file": "mitch/burrito__shift.start.5.mp3",
@@ -1329,7 +1337,7 @@
  },
  "mitch/burrito:tutorial.griddle.2": {
   "file": "mitch/burrito__tutorial.griddle.2.mp3",
-  "hash": "95cff63e"
+  "hash": "b3db5971"
  },
  "mitch/burrito:tutorial.gross.1": {
   "file": "mitch/burrito__tutorial.gross.1.mp3",
@@ -1483,6 +1491,10 @@
   "file": "mitch/burrito__tutorial.warn.missing.2.sourCream.mp3",
   "hash": "4e0d5cc9"
  },
+ "mitch/burrito:tutorial.warn.pick.1.beans.black": {
+  "file": "mitch/burrito__tutorial.warn.pick.1.beans.black.mp3",
+  "hash": "5b3e422b"
+ },
  "mitch/burrito:tutorial.warn.pick.1.protein.chicken": {
   "file": "mitch/burrito__tutorial.warn.pick.1.protein.chicken.mp3",
   "hash": "4dfb51f6"
@@ -1498,6 +1510,10 @@
  "mitch/burrito:tutorial.warn.pick.1.protein.veggies": {
   "file": "mitch/burrito__tutorial.warn.pick.1.protein.veggies.mp3",
   "hash": "d130e721"
+ },
+ "mitch/burrito:tutorial.warn.pick.1.rice.whiteRice": {
+  "file": "mitch/burrito__tutorial.warn.pick.1.rice.whiteRice.mp3",
+  "hash": "dc10762b"
  },
  "mitch/burrito:tutorial.warn.pick.1.salsa.redSalsa": {
   "file": "mitch/burrito__tutorial.warn.pick.1.salsa.redSalsa.mp3",
@@ -1519,6 +1535,10 @@
   "file": "mitch/burrito__tutorial.warn.pick.1.style.tacos.mp3",
   "hash": "169a40c1"
  },
+ "mitch/burrito:tutorial.warn.pick.2.beans.black": {
+  "file": "mitch/burrito__tutorial.warn.pick.2.beans.black.mp3",
+  "hash": "5131055a"
+ },
  "mitch/burrito:tutorial.warn.pick.2.protein.chicken": {
   "file": "mitch/burrito__tutorial.warn.pick.2.protein.chicken.mp3",
   "hash": "7e37cda3"
@@ -1534,6 +1554,10 @@
  "mitch/burrito:tutorial.warn.pick.2.protein.veggies": {
   "file": "mitch/burrito__tutorial.warn.pick.2.protein.veggies.mp3",
   "hash": "90ad80c0"
+ },
+ "mitch/burrito:tutorial.warn.pick.2.rice.whiteRice": {
+  "file": "mitch/burrito__tutorial.warn.pick.2.rice.whiteRice.mp3",
+  "hash": "f9b36b7c"
  },
  "mitch/burrito:tutorial.warn.pick.2.salsa.redSalsa": {
   "file": "mitch/burrito__tutorial.warn.pick.2.salsa.redSalsa.mp3",

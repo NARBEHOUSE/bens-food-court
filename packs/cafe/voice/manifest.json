@@ -1219,6 +1219,10 @@
   "file": "mitch/cafe__tutorial.ticket.2.mp3",
   "hash": "17a032a1"
  },
+ "mitch/cafe:tutorial.warn.done.1.bold": {
+  "file": "mitch/cafe__tutorial.warn.done.1.bold.mp3",
+  "hash": "62f39621"
+ },
  "mitch/cafe:tutorial.warn.done.1.darkGolden": {
   "file": "mitch/cafe__tutorial.warn.done.1.darkGolden.mp3",
   "hash": "342d709f"
@@ -1226,6 +1230,10 @@
  "mitch/cafe:tutorial.warn.done.1.golden": {
   "file": "mitch/cafe__tutorial.warn.done.1.golden.mp3",
   "hash": "e47b0837"
+ },
+ "mitch/cafe:tutorial.warn.done.2.bold": {
+  "file": "mitch/cafe__tutorial.warn.done.2.bold.mp3",
+  "hash": "03ce8269"
  },
  "mitch/cafe:tutorial.warn.done.2.darkGolden": {
   "file": "mitch/cafe__tutorial.warn.done.2.darkGolden.mp3",
@@ -1267,6 +1275,10 @@
   "file": "mitch/cafe__tutorial.warn.missing.1.coconut.mp3",
   "hash": "7222c4af"
  },
+ "mitch/cafe:tutorial.warn.missing.1.shot": {
+  "file": "mitch/cafe__tutorial.warn.missing.1.shot.mp3",
+  "hash": "ee1fc278"
+ },
  "mitch/cafe:tutorial.warn.missing.1.sprinkles": {
   "file": "mitch/cafe__tutorial.warn.missing.1.sprinkles.mp3",
   "hash": "a2a6ca57"
@@ -1282,6 +1294,10 @@
  "mitch/cafe:tutorial.warn.missing.2.coconut": {
   "file": "mitch/cafe__tutorial.warn.missing.2.coconut.mp3",
   "hash": "3a1acb3f"
+ },
+ "mitch/cafe:tutorial.warn.missing.2.shot": {
+  "file": "mitch/cafe__tutorial.warn.missing.2.shot.mp3",
+  "hash": "49274b6a"
  },
  "mitch/cafe:tutorial.warn.missing.2.sprinkles": {
   "file": "mitch/cafe__tutorial.warn.missing.2.sprinkles.mp3",
@@ -1327,6 +1343,10 @@
   "file": "mitch/cafe__tutorial.warn.pick.1.glaze.sugar.mp3",
   "hash": "eebffb6a"
  },
+ "mitch/cafe:tutorial.warn.pick.1.milk.whole": {
+  "file": "mitch/cafe__tutorial.warn.pick.1.milk.whole.mp3",
+  "hash": "8220ed49"
+ },
  "mitch/cafe:tutorial.warn.pick.1.size.largeCup": {
   "file": "mitch/cafe__tutorial.warn.pick.1.size.largeCup.mp3",
   "hash": "fc80f64c"
@@ -1366,6 +1386,10 @@
  "mitch/cafe:tutorial.warn.pick.2.glaze.sugar": {
   "file": "mitch/cafe__tutorial.warn.pick.2.glaze.sugar.mp3",
   "hash": "3b8585b9"
+ },
+ "mitch/cafe:tutorial.warn.pick.2.milk.whole": {
+  "file": "mitch/cafe__tutorial.warn.pick.2.milk.whole.mp3",
+  "hash": "d42d471c"
  },
  "mitch/cafe:tutorial.warn.pick.2.size.largeCup": {
   "file": "mitch/cafe__tutorial.warn.pick.2.size.largeCup.mp3",

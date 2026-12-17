@@ -215,6 +215,10 @@
   "file": "mitch/court__return.1.getAllFourToFourStarsToOpenBensBurritos.mp3",
   "hash": "9f407a9a"
  },
+ "mitch/court:return.1.getAllSevenFullyBusy": {
+  "file": "mitch/court__return.1.getAllSevenFullyBusy.mp3",
+  "hash": "6740a4e8"
+ },
  "mitch/court:return.1.getAllThreeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.1.getAllThreeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "97b7f02e"
@@ -223,9 +227,17 @@
   "file": "mitch/court__return.1.getBensBurritosAndBensSushiFullyBusy.mp3",
   "hash": "c23fea27"
  },
+ "mitch/court:return.1.getBensBurritosAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.1.getBensBurritosAndTheBurgerBarFullyBusy.mp3",
+  "hash": "2cbf7605"
+ },
  "mitch/court:return.1.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.1.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "d07e5a2e"
+ },
+ "mitch/court:return.1.getBensBurritosAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.1.getBensBurritosAndTheCafeFullyBusy.mp3",
+  "hash": "5dc07ea0"
  },
  "mitch/court:return.1.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.1.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi.mp3",
@@ -235,9 +247,17 @@
   "file": "mitch/court__return.1.getBensBurritosAndTheIceCreamEmporiumFullyBusy.mp3",
   "hash": "b92afff6"
  },
+ "mitch/court:return.1.getBensBurritosAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.1.getBensBurritosAndThePizzaParlorFullyBusy.mp3",
+  "hash": "873f47f7"
+ },
  "mitch/court:return.1.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.1.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
   "hash": "39271d84"
+ },
+ "mitch/court:return.1.getBensBurritosAndTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.1.getBensBurritosAndTheSmoothieShackFullyBusy.mp3",
+  "hash": "b3f7e601"
  },
  "mitch/court:return.1.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.1.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -263,9 +283,33 @@
   "file": "mitch/court__return.1.getBensSushiToFiveStarsToOpenTheIceCreamEmporium.mp3",
   "hash": "30851c47"
  },
+ "mitch/court:return.1.getFiveMoreFullyBusy": {
+  "file": "mitch/court__return.1.getFiveMoreFullyBusy.mp3",
+  "hash": "f2b716fb"
+ },
+ "mitch/court:return.1.getFourMoreFullyBusy": {
+  "file": "mitch/court__return.1.getFourMoreFullyBusy.mp3",
+  "hash": "688c894b"
+ },
  "mitch/court:return.1.getFourMoreToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.1.getFourMoreToFiveStarsToOpenBensSushi.mp3",
   "hash": "25694440"
+ },
+ "mitch/court:return.1.getSixMoreFullyBusy": {
+  "file": "mitch/court__return.1.getSixMoreFullyBusy.mp3",
+  "hash": "59a69be5"
+ },
+ "mitch/court:return.1.getTheBurgerBarAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.1.getTheBurgerBarAndBensSushiFullyBusy.mp3",
+  "hash": "57772905"
+ },
+ "mitch/court:return.1.getTheBurgerBarAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.1.getTheBurgerBarAndTheCafeFullyBusy.mp3",
+  "hash": "1a3e821a"
+ },
+ "mitch/court:return.1.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.1.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "180e92cf"
  },
  "mitch/court:return.1.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.1.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -295,6 +339,18 @@
   "file": "mitch/court__return.1.getTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "a47b112e"
  },
+ "mitch/court:return.1.getTheCafeAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.1.getTheCafeAndBensSushiFullyBusy.mp3",
+  "hash": "b59b38d8"
+ },
+ "mitch/court:return.1.getTheCafeAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.1.getTheCafeAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "2d67059b"
+ },
+ "mitch/court:return.1.getTheCafeFullyBusy": {
+  "file": "mitch/court__return.1.getTheCafeFullyBusy.mp3",
+  "hash": "023292a8"
+ },
  "mitch/court:return.1.getTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.1.getTheCafeToFiveStarsToOpenBensSushi.mp3",
   "hash": "717c17d9"
@@ -315,9 +371,33 @@
   "file": "mitch/court__return.1.getTheIceCreamEmporiumToFiveStarsForTheBigCourtCelebration.mp3",
   "hash": "79e2677a"
  },
+ "mitch/court:return.1.getThePizzaParlorAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.1.getThePizzaParlorAndBensSushiFullyBusy.mp3",
+  "hash": "2cdc2b63"
+ },
+ "mitch/court:return.1.getThePizzaParlorAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.1.getThePizzaParlorAndTheBurgerBarFullyBusy.mp3",
+  "hash": "e0140021"
+ },
+ "mitch/court:return.1.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.1.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
+  "hash": "88bfd8f2"
+ },
+ "mitch/court:return.1.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos": {
+  "file": "mitch/court__return.1.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
+  "hash": "3cba4b3a"
+ },
  "mitch/court:return.1.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.1.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "ffd64f62"
+ },
+ "mitch/court:return.1.getThePizzaParlorAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.1.getThePizzaParlorAndTheCafeFullyBusy.mp3",
+  "hash": "a9bc4eb4"
+ },
+ "mitch/court:return.1.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.1.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "9a542b6d"
  },
  "mitch/court:return.1.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.1.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -326,6 +406,14 @@
  "mitch/court:return.1.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.1.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "0a000dc9"
+ },
+ "mitch/court:return.1.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.1.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "e583a63a"
+ },
+ "mitch/court:return.1.getThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.1.getThePizzaParlorFullyBusy.mp3",
+  "hash": "9970a30f"
  },
  "mitch/court:return.1.getThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.1.getThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
@@ -339,6 +427,14 @@
   "file": "mitch/court__return.1.getThePizzaParlorToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "3df57c38"
  },
+ "mitch/court:return.1.getTheSmoothieShackAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.1.getTheSmoothieShackAndBensSushiFullyBusy.mp3",
+  "hash": "258d67f1"
+ },
+ "mitch/court:return.1.getTheSmoothieShackAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.1.getTheSmoothieShackAndTheBurgerBarFullyBusy.mp3",
+  "hash": "c815bbab"
+ },
  "mitch/court:return.1.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.1.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "e6a71620"
@@ -347,13 +443,37 @@
   "file": "mitch/court__return.1.getTheSmoothieShackAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
   "hash": "d111dfac"
  },
+ "mitch/court:return.1.getTheSmoothieShackAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.1.getTheSmoothieShackAndTheCafeFullyBusy.mp3",
+  "hash": "9188c50e"
+ },
+ "mitch/court:return.1.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.1.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "107d08fb"
+ },
  "mitch/court:return.1.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.1.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos.mp3",
   "hash": "52b536dd"
  },
+ "mitch/court:return.1.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.1.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "864e7d68"
+ },
+ "mitch/court:return.1.getTheSmoothieShackAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.1.getTheSmoothieShackAndThePizzaParlorFullyBusy.mp3",
+  "hash": "a4808311"
+ },
+ "mitch/court:return.1.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.1.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
+  "hash": "bd906aa2"
+ },
  "mitch/court:return.1.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.1.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos.mp3",
   "hash": "4a9df42a"
+ },
+ "mitch/court:return.1.getTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.1.getTheSmoothieShackFullyBusy.mp3",
+  "hash": "6de03ed9"
  },
  "mitch/court:return.1.getTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.1.getTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -383,6 +503,10 @@
   "file": "mitch/court__return.2.getAllFourToFourStarsToOpenBensBurritos.mp3",
   "hash": "13dc1f10"
  },
+ "mitch/court:return.2.getAllSevenFullyBusy": {
+  "file": "mitch/court__return.2.getAllSevenFullyBusy.mp3",
+  "hash": "d6452772"
+ },
  "mitch/court:return.2.getAllThreeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.2.getAllThreeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "6ff34a98"
@@ -391,9 +515,17 @@
   "file": "mitch/court__return.2.getBensBurritosAndBensSushiFullyBusy.mp3",
   "hash": "4e294819"
  },
+ "mitch/court:return.2.getBensBurritosAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.2.getBensBurritosAndTheBurgerBarFullyBusy.mp3",
+  "hash": "c7bdda43"
+ },
  "mitch/court:return.2.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.2.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "133092a8"
+ },
+ "mitch/court:return.2.getBensBurritosAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.2.getBensBurritosAndTheCafeFullyBusy.mp3",
+  "hash": "60bfd1a6"
  },
  "mitch/court:return.2.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.2.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi.mp3",
@@ -403,9 +535,17 @@
   "file": "mitch/court__return.2.getBensBurritosAndTheIceCreamEmporiumFullyBusy.mp3",
   "hash": "468b6440"
  },
+ "mitch/court:return.2.getBensBurritosAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.2.getBensBurritosAndThePizzaParlorFullyBusy.mp3",
+  "hash": "e60508d9"
+ },
  "mitch/court:return.2.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.2.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
   "hash": "328bf7ba"
+ },
+ "mitch/court:return.2.getBensBurritosAndTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.2.getBensBurritosAndTheSmoothieShackFullyBusy.mp3",
+  "hash": "0d49d5f7"
  },
  "mitch/court:return.2.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.2.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -431,9 +571,33 @@
   "file": "mitch/court__return.2.getBensSushiToFiveStarsToOpenTheIceCreamEmporium.mp3",
   "hash": "abc34571"
  },
+ "mitch/court:return.2.getFiveMoreFullyBusy": {
+  "file": "mitch/court__return.2.getFiveMoreFullyBusy.mp3",
+  "hash": "16259fd1"
+ },
+ "mitch/court:return.2.getFourMoreFullyBusy": {
+  "file": "mitch/court__return.2.getFourMoreFullyBusy.mp3",
+  "hash": "27cfe49d"
+ },
  "mitch/court:return.2.getFourMoreToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.2.getFourMoreToFiveStarsToOpenBensSushi.mp3",
   "hash": "4b468616"
+ },
+ "mitch/court:return.2.getSixMoreFullyBusy": {
+  "file": "mitch/court__return.2.getSixMoreFullyBusy.mp3",
+  "hash": "7ae835db"
+ },
+ "mitch/court:return.2.getTheBurgerBarAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.2.getTheBurgerBarAndBensSushiFullyBusy.mp3",
+  "hash": "09f752db"
+ },
+ "mitch/court:return.2.getTheBurgerBarAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.2.getTheBurgerBarAndTheCafeFullyBusy.mp3",
+  "hash": "af191f9c"
+ },
+ "mitch/court:return.2.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.2.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "243e20e5"
  },
  "mitch/court:return.2.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.2.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -463,6 +627,18 @@
   "file": "mitch/court__return.2.getTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "5389ed10"
  },
+ "mitch/court:return.2.getTheCafeAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.2.getTheCafeAndBensSushiFullyBusy.mp3",
+  "hash": "1200d7b6"
+ },
+ "mitch/court:return.2.getTheCafeAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.2.getTheCafeAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "0b611d49"
+ },
+ "mitch/court:return.2.getTheCafeFullyBusy": {
+  "file": "mitch/court__return.2.getTheCafeFullyBusy.mp3",
+  "hash": "13f3c042"
+ },
  "mitch/court:return.2.getTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.2.getTheCafeToFiveStarsToOpenBensSushi.mp3",
   "hash": "2a0fe7a7"
@@ -483,9 +659,33 @@
   "file": "mitch/court__return.2.getTheIceCreamEmporiumToFiveStarsForTheBigCourtCelebration.mp3",
   "hash": "f1606f8c"
  },
+ "mitch/court:return.2.getThePizzaParlorAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.2.getThePizzaParlorAndBensSushiFullyBusy.mp3",
+  "hash": "053bdfed"
+ },
+ "mitch/court:return.2.getThePizzaParlorAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.2.getThePizzaParlorAndTheBurgerBarFullyBusy.mp3",
+  "hash": "043e36d7"
+ },
+ "mitch/court:return.2.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.2.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
+  "hash": "75d961e4"
+ },
+ "mitch/court:return.2.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos": {
+  "file": "mitch/court__return.2.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
+  "hash": "cde22688"
+ },
  "mitch/court:return.2.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.2.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "a84d3580"
+ },
+ "mitch/court:return.2.getThePizzaParlorAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.2.getThePizzaParlorAndTheCafeFullyBusy.mp3",
+  "hash": "2309cc12"
+ },
+ "mitch/court:return.2.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.2.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "d7e43ef7"
  },
  "mitch/court:return.2.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.2.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -494,6 +694,14 @@
  "mitch/court:return.2.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.2.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "93cb244f"
+ },
+ "mitch/court:return.2.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.2.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "73a86e0c"
+ },
+ "mitch/court:return.2.getThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.2.getThePizzaParlorFullyBusy.mp3",
+  "hash": "0bf03335"
  },
  "mitch/court:return.2.getThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.2.getThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
@@ -507,6 +715,14 @@
   "file": "mitch/court__return.2.getThePizzaParlorToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "efa43296"
  },
+ "mitch/court:return.2.getTheSmoothieShackAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.2.getTheSmoothieShackAndBensSushiFullyBusy.mp3",
+  "hash": "302e30bf"
+ },
+ "mitch/court:return.2.getTheSmoothieShackAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.2.getTheSmoothieShackAndTheBurgerBarFullyBusy.mp3",
+  "hash": "4137d90d"
+ },
  "mitch/court:return.2.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.2.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "ba105bc6"
@@ -515,13 +731,37 @@
   "file": "mitch/court__return.2.getTheSmoothieShackAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
   "hash": "9fa59206"
  },
+ "mitch/court:return.2.getTheSmoothieShackAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.2.getTheSmoothieShackAndTheCafeFullyBusy.mp3",
+  "hash": "e4a74e68"
+ },
+ "mitch/court:return.2.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.2.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "27ee3399"
+ },
  "mitch/court:return.2.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.2.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos.mp3",
   "hash": "654f2daf"
  },
+ "mitch/court:return.2.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.2.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "805e79fe"
+ },
+ "mitch/court:return.2.getTheSmoothieShackAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.2.getTheSmoothieShackAndThePizzaParlorFullyBusy.mp3",
+  "hash": "aab6c94f"
+ },
+ "mitch/court:return.2.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.2.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
+  "hash": "86493f6c"
+ },
  "mitch/court:return.2.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.2.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos.mp3",
   "hash": "9d331700"
+ },
+ "mitch/court:return.2.getTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.2.getTheSmoothieShackFullyBusy.mp3",
+  "hash": "a66dca3b"
  },
  "mitch/court:return.2.getTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.2.getTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -551,6 +791,10 @@
   "file": "mitch/court__return.3.getAllFourToFourStarsToOpenBensBurritos.mp3",
   "hash": "d1793028"
  },
+ "mitch/court:return.3.getAllSevenFullyBusy": {
+  "file": "mitch/court__return.3.getAllSevenFullyBusy.mp3",
+  "hash": "d7a69b3a"
+ },
  "mitch/court:return.3.getAllThreeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.3.getAllThreeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "ff37bb00"
@@ -559,9 +803,17 @@
   "file": "mitch/court__return.3.getBensBurritosAndBensSushiFullyBusy.mp3",
   "hash": "63492891"
  },
+ "mitch/court:return.3.getBensBurritosAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.3.getBensBurritosAndTheBurgerBarFullyBusy.mp3",
+  "hash": "8fdd1ecb"
+ },
  "mitch/court:return.3.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.3.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "26b3f8c0"
+ },
+ "mitch/court:return.3.getBensBurritosAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.3.getBensBurritosAndTheCafeFullyBusy.mp3",
+  "hash": "c8fe1b6e"
  },
  "mitch/court:return.3.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.3.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi.mp3",
@@ -571,9 +823,17 @@
   "file": "mitch/court__return.3.getBensBurritosAndTheIceCreamEmporiumFullyBusy.mp3",
   "hash": "45b42f48"
  },
+ "mitch/court:return.3.getBensBurritosAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.3.getBensBurritosAndThePizzaParlorFullyBusy.mp3",
+  "hash": "f004eab1"
+ },
  "mitch/court:return.3.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.3.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
   "hash": "1bd69142"
+ },
+ "mitch/court:return.3.getBensBurritosAndTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.3.getBensBurritosAndTheSmoothieShackFullyBusy.mp3",
+  "hash": "910d574f"
  },
  "mitch/court:return.3.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.3.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -599,9 +859,33 @@
   "file": "mitch/court__return.3.getBensSushiToFiveStarsToOpenTheIceCreamEmporium.mp3",
   "hash": "06a64059"
  },
+ "mitch/court:return.3.getFiveMoreFullyBusy": {
+  "file": "mitch/court__return.3.getFiveMoreFullyBusy.mp3",
+  "hash": "0a9ce379"
+ },
+ "mitch/court:return.3.getFourMoreFullyBusy": {
+  "file": "mitch/court__return.3.getFourMoreFullyBusy.mp3",
+  "hash": "40bf9c25"
+ },
  "mitch/court:return.3.getFourMoreToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.3.getFourMoreToFiveStarsToOpenBensSushi.mp3",
   "hash": "dd93414e"
+ },
+ "mitch/court:return.3.getSixMoreFullyBusy": {
+  "file": "mitch/court__return.3.getSixMoreFullyBusy.mp3",
+  "hash": "cfa1d703"
+ },
+ "mitch/court:return.3.getTheBurgerBarAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.3.getTheBurgerBarAndBensSushiFullyBusy.mp3",
+  "hash": "03877873"
+ },
+ "mitch/court:return.3.getTheBurgerBarAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.3.getTheBurgerBarAndTheCafeFullyBusy.mp3",
+  "hash": "21fd8944"
+ },
+ "mitch/court:return.3.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.3.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "9690a4bd"
  },
  "mitch/court:return.3.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.3.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -631,6 +915,18 @@
   "file": "mitch/court__return.3.getTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "70080068"
  },
+ "mitch/court:return.3.getTheCafeAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.3.getTheCafeAndBensSushiFullyBusy.mp3",
+  "hash": "ffaa486e"
+ },
+ "mitch/court:return.3.getTheCafeAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.3.getTheCafeAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "ecff5dd1"
+ },
+ "mitch/court:return.3.getTheCafeFullyBusy": {
+  "file": "mitch/court__return.3.getTheCafeFullyBusy.mp3",
+  "hash": "df5644ba"
+ },
  "mitch/court:return.3.getTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.3.getTheCafeToFiveStarsToOpenBensSushi.mp3",
   "hash": "f15cce6f"
@@ -651,9 +947,33 @@
   "file": "mitch/court__return.3.getTheIceCreamEmporiumToFiveStarsForTheBigCourtCelebration.mp3",
   "hash": "b6be1ab4"
  },
+ "mitch/court:return.3.getThePizzaParlorAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.3.getThePizzaParlorAndBensSushiFullyBusy.mp3",
+  "hash": "9fef1d35"
+ },
+ "mitch/court:return.3.getThePizzaParlorAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.3.getThePizzaParlorAndTheBurgerBarFullyBusy.mp3",
+  "hash": "ca7d3aaf"
+ },
+ "mitch/court:return.3.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.3.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
+  "hash": "f8a18fcc"
+ },
+ "mitch/court:return.3.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos": {
+  "file": "mitch/court__return.3.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
+  "hash": "28f2f260"
+ },
  "mitch/court:return.3.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.3.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "bb268f58"
+ },
+ "mitch/court:return.3.getThePizzaParlorAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.3.getThePizzaParlorAndTheCafeFullyBusy.mp3",
+  "hash": "d3caaa4a"
+ },
+ "mitch/court:return.3.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.3.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "ece9903f"
  },
  "mitch/court:return.3.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.3.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -662,6 +982,14 @@
  "mitch/court:return.3.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.3.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "534619e7"
+ },
+ "mitch/court:return.3.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.3.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "749c4144"
+ },
+ "mitch/court:return.3.getThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.3.getThePizzaParlorFullyBusy.mp3",
+  "hash": "5e9b4ebd"
  },
  "mitch/court:return.3.getThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.3.getThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
@@ -675,6 +1003,14 @@
   "file": "mitch/court__return.3.getThePizzaParlorToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "25e1dbbe"
  },
+ "mitch/court:return.3.getTheSmoothieShackAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.3.getTheSmoothieShackAndBensSushiFullyBusy.mp3",
+  "hash": "2d9b77a7"
+ },
+ "mitch/court:return.3.getTheSmoothieShackAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.3.getTheSmoothieShackAndTheBurgerBarFullyBusy.mp3",
+  "hash": "c5826a85"
+ },
  "mitch/court:return.3.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.3.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "0ba373ae"
@@ -683,13 +1019,37 @@
   "file": "mitch/court__return.3.getTheSmoothieShackAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
   "hash": "d2a0755e"
  },
+ "mitch/court:return.3.getTheSmoothieShackAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.3.getTheSmoothieShackAndTheCafeFullyBusy.mp3",
+  "hash": "38ad3720"
+ },
+ "mitch/court:return.3.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.3.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "bc584621"
+ },
  "mitch/court:return.3.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.3.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos.mp3",
   "hash": "d731da27"
  },
+ "mitch/court:return.3.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.3.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "e7880476"
+ },
+ "mitch/court:return.3.getTheSmoothieShackAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.3.getTheSmoothieShackAndThePizzaParlorFullyBusy.mp3",
+  "hash": "00ba9077"
+ },
+ "mitch/court:return.3.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.3.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
+  "hash": "5c859304"
+ },
  "mitch/court:return.3.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.3.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos.mp3",
   "hash": "cc6b92a8"
+ },
+ "mitch/court:return.3.getTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.3.getTheSmoothieShackFullyBusy.mp3",
+  "hash": "4be7dc43"
  },
  "mitch/court:return.3.getTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.3.getTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -719,6 +1079,10 @@
   "file": "mitch/court__return.4.getAllFourToFourStarsToOpenBensBurritos.mp3",
   "hash": "4fbffa87"
  },
+ "mitch/court:return.4.getAllSevenFullyBusy": {
+  "file": "mitch/court__return.4.getAllSevenFullyBusy.mp3",
+  "hash": "e30f74db"
+ },
  "mitch/court:return.4.getAllThreeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.4.getAllThreeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "bbfdfed3"
@@ -727,9 +1091,17 @@
   "file": "mitch/court__return.4.getBensBurritosAndBensSushiFullyBusy.mp3",
   "hash": "494993b6"
  },
+ "mitch/court:return.4.getBensBurritosAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.4.getBensBurritosAndTheBurgerBarFullyBusy.mp3",
+  "hash": "b553bc8e"
+ },
  "mitch/court:return.4.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.4.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "b9af537b"
+ },
+ "mitch/court:return.4.getBensBurritosAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.4.getBensBurritosAndTheCafeFullyBusy.mp3",
+  "hash": "7e9fa223"
  },
  "mitch/court:return.4.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.4.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi.mp3",
@@ -739,9 +1111,17 @@
   "file": "mitch/court__return.4.getBensBurritosAndTheIceCreamEmporiumFullyBusy.mp3",
   "hash": "b1f2b149"
  },
+ "mitch/court:return.4.getBensBurritosAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.4.getBensBurritosAndThePizzaParlorFullyBusy.mp3",
+  "hash": "b0edb944"
+ },
  "mitch/court:return.4.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.4.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
   "hash": "6333b4bd"
+ },
+ "mitch/court:return.4.getBensBurritosAndTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.4.getBensBurritosAndTheSmoothieShackFullyBusy.mp3",
+  "hash": "fcc69d4e"
  },
  "mitch/court:return.4.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.4.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -767,9 +1147,33 @@
   "file": "mitch/court__return.4.getBensSushiToFiveStarsToOpenTheIceCreamEmporium.mp3",
   "hash": "d54b9784"
  },
+ "mitch/court:return.4.getFiveMoreFullyBusy": {
+  "file": "mitch/court__return.4.getFiveMoreFullyBusy.mp3",
+  "hash": "1f0f0900"
+ },
+ "mitch/court:return.4.getFourMoreFullyBusy": {
+  "file": "mitch/court__return.4.getFourMoreFullyBusy.mp3",
+  "hash": "7d93cc7c"
+ },
  "mitch/court:return.4.getFourMoreToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.4.getFourMoreToFiveStarsToOpenBensSushi.mp3",
   "hash": "cee7afc5"
+ },
+ "mitch/court:return.4.getSixMoreFullyBusy": {
+  "file": "mitch/court__return.4.getSixMoreFullyBusy.mp3",
+  "hash": "227031c8"
+ },
+ "mitch/court:return.4.getTheBurgerBarAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.4.getTheBurgerBarAndBensSushiFullyBusy.mp3",
+  "hash": "a9ecc918"
+ },
+ "mitch/court:return.4.getTheBurgerBarAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.4.getTheBurgerBarAndTheCafeFullyBusy.mp3",
+  "hash": "fcafd171"
+ },
+ "mitch/court:return.4.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.4.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "c7904802"
  },
  "mitch/court:return.4.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.4.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -799,6 +1203,18 @@
   "file": "mitch/court__return.4.getTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "e984cc5d"
  },
+ "mitch/court:return.4.getTheCafeAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.4.getTheCafeAndBensSushiFullyBusy.mp3",
+  "hash": "dc83d085"
+ },
+ "mitch/court:return.4.getTheCafeAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.4.getTheCafeAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "b9c42814"
+ },
+ "mitch/court:return.4.getTheCafeFullyBusy": {
+  "file": "mitch/court__return.4.getTheCafeFullyBusy.mp3",
+  "hash": "a432844d"
+ },
  "mitch/court:return.4.getTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.4.getTheCafeToFiveStarsToOpenBensSushi.mp3",
   "hash": "d81e3806"
@@ -819,9 +1235,33 @@
   "file": "mitch/court__return.4.getTheIceCreamEmporiumToFiveStarsForTheBigCourtCelebration.mp3",
   "hash": "0fdf6fd5"
  },
+ "mitch/court:return.4.getThePizzaParlorAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.4.getThePizzaParlorAndBensSushiFullyBusy.mp3",
+  "hash": "697fe9e6"
+ },
+ "mitch/court:return.4.getThePizzaParlorAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.4.getThePizzaParlorAndTheBurgerBarFullyBusy.mp3",
+  "hash": "815d20fe"
+ },
+ "mitch/court:return.4.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.4.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
+  "hash": "9b16daab"
+ },
+ "mitch/court:return.4.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos": {
+  "file": "mitch/court__return.4.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
+  "hash": "53dc56cd"
+ },
  "mitch/court:return.4.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.4.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "c10452bb"
+ },
+ "mitch/court:return.4.getThePizzaParlorAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.4.getThePizzaParlorAndTheCafeFullyBusy.mp3",
+  "hash": "cff77c13"
+ },
+ "mitch/court:return.4.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.4.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "68f5c6b8"
  },
  "mitch/court:return.4.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.4.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -830,6 +1270,14 @@
  "mitch/court:return.4.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.4.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "301e64ec"
+ },
+ "mitch/court:return.4.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.4.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "978fddf9"
+ },
+ "mitch/court:return.4.getThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.4.getThePizzaParlorFullyBusy.mp3",
+  "hash": "1159f472"
  },
  "mitch/court:return.4.getThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.4.getThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
@@ -843,6 +1291,14 @@
   "file": "mitch/court__return.4.getThePizzaParlorToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "c7bd37af"
  },
+ "mitch/court:return.4.getTheSmoothieShackAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.4.getTheSmoothieShackAndBensSushiFullyBusy.mp3",
+  "hash": "806d56a0"
+ },
+ "mitch/court:return.4.getTheSmoothieShackAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.4.getTheSmoothieShackAndTheBurgerBarFullyBusy.mp3",
+  "hash": "c8e3a5ec"
+ },
  "mitch/court:return.4.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.4.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "948aa1b5"
@@ -851,13 +1307,37 @@
   "file": "mitch/court__return.4.getTheSmoothieShackAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
   "hash": "bc8009e3"
  },
+ "mitch/court:return.4.getTheSmoothieShackAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.4.getTheSmoothieShackAndTheCafeFullyBusy.mp3",
+  "hash": "8bafa4a9"
+ },
+ "mitch/court:return.4.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.4.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "fce4a2ca"
+ },
  "mitch/court:return.4.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.4.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos.mp3",
   "hash": "c0b990a2"
  },
+ "mitch/court:return.4.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.4.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "11b03b13"
+ },
+ "mitch/court:return.4.getTheSmoothieShackAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.4.getTheSmoothieShackAndThePizzaParlorFullyBusy.mp3",
+  "hash": "b6dd923e"
+ },
+ "mitch/court:return.4.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.4.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
+  "hash": "5933e3eb"
+ },
  "mitch/court:return.4.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.4.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos.mp3",
   "hash": "254bfb0d"
+ },
+ "mitch/court:return.4.getTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.4.getTheSmoothieShackFullyBusy.mp3",
+  "hash": "a90c9fb0"
  },
  "mitch/court:return.4.getTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.4.getTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -887,6 +1367,10 @@
   "file": "mitch/court__return.5.getAllFourToFourStarsToOpenBensBurritos.mp3",
   "hash": "1e11d76c"
  },
+ "mitch/court:return.5.getAllSevenFullyBusy": {
+  "file": "mitch/court__return.5.getAllSevenFullyBusy.mp3",
+  "hash": "595a698e"
+ },
  "mitch/court:return.5.getAllThreeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.5.getAllThreeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "422b8a4c"
@@ -895,9 +1379,17 @@
   "file": "mitch/court__return.5.getBensBurritosAndBensSushiFullyBusy.mp3",
   "hash": "20a879fd"
  },
+ "mitch/court:return.5.getBensBurritosAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.5.getBensBurritosAndTheBurgerBarFullyBusy.mp3",
+  "hash": "d48581a7"
+ },
  "mitch/court:return.5.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.5.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "b31220f4"
+ },
+ "mitch/court:return.5.getBensBurritosAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.5.getBensBurritosAndTheCafeFullyBusy.mp3",
+  "hash": "a711b822"
  },
  "mitch/court:return.5.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.5.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi.mp3",
@@ -907,9 +1399,17 @@
   "file": "mitch/court__return.5.getBensBurritosAndTheIceCreamEmporiumFullyBusy.mp3",
   "hash": "cad1245c"
  },
+ "mitch/court:return.5.getBensBurritosAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.5.getBensBurritosAndThePizzaParlorFullyBusy.mp3",
+  "hash": "6bbcfc55"
+ },
  "mitch/court:return.5.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.5.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
   "hash": "a9484f3e"
+ },
+ "mitch/court:return.5.getBensBurritosAndTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.5.getBensBurritosAndTheSmoothieShackFullyBusy.mp3",
+  "hash": "7863505b"
  },
  "mitch/court:return.5.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.5.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -935,9 +1435,33 @@
   "file": "mitch/court__return.5.getBensSushiToFiveStarsToOpenTheIceCreamEmporium.mp3",
   "hash": "3e1d590d"
  },
+ "mitch/court:return.5.getFiveMoreFullyBusy": {
+  "file": "mitch/court__return.5.getFiveMoreFullyBusy.mp3",
+  "hash": "7fec328d"
+ },
+ "mitch/court:return.5.getFourMoreFullyBusy": {
+  "file": "mitch/court__return.5.getFourMoreFullyBusy.mp3",
+  "hash": "dfcb63b9"
+ },
  "mitch/court:return.5.getFourMoreToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.5.getFourMoreToFiveStarsToOpenBensSushi.mp3",
   "hash": "ce0ea69a"
+ },
+ "mitch/court:return.5.getSixMoreFullyBusy": {
+  "file": "mitch/court__return.5.getSixMoreFullyBusy.mp3",
+  "hash": "1a141687"
+ },
+ "mitch/court:return.5.getTheBurgerBarAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.5.getTheBurgerBarAndBensSushiFullyBusy.mp3",
+  "hash": "cb37f3e7"
+ },
+ "mitch/court:return.5.getTheBurgerBarAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.5.getTheBurgerBarAndTheCafeFullyBusy.mp3",
+  "hash": "0514e5e0"
+ },
+ "mitch/court:return.5.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.5.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "8d09c3e1"
  },
  "mitch/court:return.5.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.5.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -967,6 +1491,18 @@
   "file": "mitch/court__return.5.getTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "9c55eefc"
  },
+ "mitch/court:return.5.getTheCafeAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.5.getTheCafeAndBensSushiFullyBusy.mp3",
+  "hash": "b10e910a"
+ },
+ "mitch/court:return.5.getTheCafeAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.5.getTheCafeAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "a7a58dd5"
+ },
+ "mitch/court:return.5.getTheCafeFullyBusy": {
+  "file": "mitch/court__return.5.getTheCafeFullyBusy.mp3",
+  "hash": "3c218766"
+ },
  "mitch/court:return.5.getTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.5.getTheCafeToFiveStarsToOpenBensSushi.mp3",
   "hash": "ad1b9e43"
@@ -987,9 +1523,33 @@
   "file": "mitch/court__return.5.getTheIceCreamEmporiumToFiveStarsForTheBigCourtCelebration.mp3",
   "hash": "4531bd80"
  },
+ "mitch/court:return.5.getThePizzaParlorAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.5.getThePizzaParlorAndBensSushiFullyBusy.mp3",
+  "hash": "be5d1d31"
+ },
+ "mitch/court:return.5.getThePizzaParlorAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.5.getThePizzaParlorAndTheBurgerBarFullyBusy.mp3",
+  "hash": "f029fceb"
+ },
+ "mitch/court:return.5.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.5.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
+  "hash": "f54dcd60"
+ },
+ "mitch/court:return.5.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos": {
+  "file": "mitch/court__return.5.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
+  "hash": "336f7fec"
+ },
  "mitch/court:return.5.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.5.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "8a185d04"
+ },
+ "mitch/court:return.5.getThePizzaParlorAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.5.getThePizzaParlorAndTheCafeFullyBusy.mp3",
+  "hash": "46fc9bce"
+ },
+ "mitch/court:return.5.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.5.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "704239bb"
  },
  "mitch/court:return.5.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.5.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -998,6 +1558,14 @@
  "mitch/court:return.5.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.5.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "f6a31b2b"
+ },
+ "mitch/court:return.5.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.5.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "88676d28"
+ },
+ "mitch/court:return.5.getThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.5.getThePizzaParlorFullyBusy.mp3",
+  "hash": "d18e9319"
  },
  "mitch/court:return.5.getThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.5.getThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
@@ -1011,6 +1579,14 @@
   "file": "mitch/court__return.5.getThePizzaParlorToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "cdac0fda"
  },
+ "mitch/court:return.5.getTheSmoothieShackAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.5.getTheSmoothieShackAndBensSushiFullyBusy.mp3",
+  "hash": "4c07438b"
+ },
+ "mitch/court:return.5.getTheSmoothieShackAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.5.getTheSmoothieShackAndTheBurgerBarFullyBusy.mp3",
+  "hash": "21cef359"
+ },
  "mitch/court:return.5.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.5.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "d81cc33a"
@@ -1019,13 +1595,37 @@
   "file": "mitch/court__return.5.getTheSmoothieShackAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
   "hash": "6153ad52"
  },
+ "mitch/court:return.5.getTheSmoothieShackAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.5.getTheSmoothieShackAndTheCafeFullyBusy.mp3",
+  "hash": "7493140c"
+ },
+ "mitch/court:return.5.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.5.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "a92c9b55"
+ },
  "mitch/court:return.5.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.5.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos.mp3",
   "hash": "51a8b203"
  },
+ "mitch/court:return.5.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.5.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "260f2972"
+ },
+ "mitch/court:return.5.getTheSmoothieShackAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.5.getTheSmoothieShackAndThePizzaParlorFullyBusy.mp3",
+  "hash": "6f7398d3"
+ },
+ "mitch/court:return.5.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.5.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
+  "hash": "1c22e478"
+ },
  "mitch/court:return.5.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.5.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos.mp3",
   "hash": "60a75b34"
+ },
+ "mitch/court:return.5.getTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.5.getTheSmoothieShackFullyBusy.mp3",
+  "hash": "9c1f4a37"
  },
  "mitch/court:return.5.getTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.5.getTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -1055,6 +1655,10 @@
   "file": "mitch/court__return.6.getAllFourToFourStarsToOpenBensBurritos.mp3",
   "hash": "7a8e330a"
  },
+ "mitch/court:return.6.getAllSevenFullyBusy": {
+  "file": "mitch/court__return.6.getAllSevenFullyBusy.mp3",
+  "hash": "d0c5ffa8"
+ },
  "mitch/court:return.6.getAllThreeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.6.getAllThreeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "aa9ea0ee"
@@ -1063,9 +1667,17 @@
   "file": "mitch/court__return.6.getBensBurritosAndBensSushiFullyBusy.mp3",
   "hash": "6691fb0d"
  },
+ "mitch/court:return.6.getBensBurritosAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.6.getBensBurritosAndTheBurgerBarFullyBusy.mp3",
+  "hash": "cc70a773"
+ },
  "mitch/court:return.6.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.6.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "223ce2ae"
+ },
+ "mitch/court:return.6.getBensBurritosAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.6.getBensBurritosAndTheCafeFullyBusy.mp3",
+  "hash": "2fdb0df0"
  },
  "mitch/court:return.6.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.6.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi.mp3",
@@ -1075,9 +1687,17 @@
   "file": "mitch/court__return.6.getBensBurritosAndTheIceCreamEmporiumFullyBusy.mp3",
   "hash": "bcd2fd86"
  },
+ "mitch/court:return.6.getBensBurritosAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.6.getBensBurritosAndThePizzaParlorFullyBusy.mp3",
+  "hash": "8500f11d"
+ },
  "mitch/court:return.6.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.6.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
   "hash": "782deac4"
+ },
+ "mitch/court:return.6.getBensBurritosAndTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.6.getBensBurritosAndTheSmoothieShackFullyBusy.mp3",
+  "hash": "bd86d98f"
  },
  "mitch/court:return.6.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.6.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -1103,9 +1723,33 @@
   "file": "mitch/court__return.6.getBensSushiToFiveStarsToOpenTheIceCreamEmporium.mp3",
   "hash": "6778cc8d"
  },
+ "mitch/court:return.6.getFiveMoreFullyBusy": {
+  "file": "mitch/court__return.6.getFiveMoreFullyBusy.mp3",
+  "hash": "a5644a31"
+ },
+ "mitch/court:return.6.getFourMoreFullyBusy": {
+  "file": "mitch/court__return.6.getFourMoreFullyBusy.mp3",
+  "hash": "72fafa61"
+ },
  "mitch/court:return.6.getFourMoreToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.6.getFourMoreToFiveStarsToOpenBensSushi.mp3",
   "hash": "e949ba10"
+ },
+ "mitch/court:return.6.getSixMoreFullyBusy": {
+  "file": "mitch/court__return.6.getSixMoreFullyBusy.mp3",
+  "hash": "e6614133"
+ },
+ "mitch/court:return.6.getTheBurgerBarAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.6.getTheBurgerBarAndBensSushiFullyBusy.mp3",
+  "hash": "93469c53"
+ },
+ "mitch/court:return.6.getTheBurgerBarAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.6.getTheBurgerBarAndTheCafeFullyBusy.mp3",
+  "hash": "e475492a"
+ },
+ "mitch/court:return.6.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.6.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "6d824805"
  },
  "mitch/court:return.6.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.6.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -1135,6 +1779,18 @@
   "file": "mitch/court__return.6.getTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "ed6fa0ae"
  },
+ "mitch/court:return.6.getTheCafeAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.6.getTheCafeAndBensSushiFullyBusy.mp3",
+  "hash": "f50ea598"
+ },
+ "mitch/court:return.6.getTheCafeAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.6.getTheCafeAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "903527d1"
+ },
+ "mitch/court:return.6.getTheCafeFullyBusy": {
+  "file": "mitch/court__return.6.getTheCafeFullyBusy.mp3",
+  "hash": "df01f5a8"
+ },
  "mitch/court:return.6.getTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.6.getTheCafeToFiveStarsToOpenBensSushi.mp3",
   "hash": "f4093677"
@@ -1155,9 +1811,33 @@
   "file": "mitch/court__return.6.getTheIceCreamEmporiumToFiveStarsForTheBigCourtCelebration.mp3",
   "hash": "ec228d6a"
  },
+ "mitch/court:return.6.getThePizzaParlorAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.6.getThePizzaParlorAndBensSushiFullyBusy.mp3",
+  "hash": "95080b29"
+ },
+ "mitch/court:return.6.getThePizzaParlorAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.6.getThePizzaParlorAndTheBurgerBarFullyBusy.mp3",
+  "hash": "799724ef"
+ },
+ "mitch/court:return.6.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.6.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
+  "hash": "30cb0352"
+ },
+ "mitch/court:return.6.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos": {
+  "file": "mitch/court__return.6.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
+  "hash": "5c62070a"
+ },
  "mitch/court:return.6.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.6.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "7dcdd862"
+ },
+ "mitch/court:return.6.getThePizzaParlorAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.6.getThePizzaParlorAndTheCafeFullyBusy.mp3",
+  "hash": "e1e35494"
+ },
+ "mitch/court:return.6.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.6.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "382aa60b"
  },
  "mitch/court:return.6.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.6.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -1166,6 +1846,14 @@
  "mitch/court:return.6.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.6.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "03f93a07"
+ },
+ "mitch/court:return.6.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.6.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "6d4eb74a"
+ },
+ "mitch/court:return.6.getThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.6.getThePizzaParlorFullyBusy.mp3",
+  "hash": "49ce3245"
  },
  "mitch/court:return.6.getThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.6.getThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
@@ -1179,6 +1867,14 @@
   "file": "mitch/court__return.6.getThePizzaParlorToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "73137358"
  },
+ "mitch/court:return.6.getTheSmoothieShackAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.6.getTheSmoothieShackAndBensSushiFullyBusy.mp3",
+  "hash": "1c8dbddf"
+ },
+ "mitch/court:return.6.getTheSmoothieShackAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.6.getTheSmoothieShackAndTheBurgerBarFullyBusy.mp3",
+  "hash": "5499c801"
+ },
  "mitch/court:return.6.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.6.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "f79bb830"
@@ -1187,13 +1883,37 @@
   "file": "mitch/court__return.6.getTheSmoothieShackAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
   "hash": "00e19f5c"
  },
+ "mitch/court:return.6.getTheSmoothieShackAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.6.getTheSmoothieShackAndTheCafeFullyBusy.mp3",
+  "hash": "26cc7d8e"
+ },
+ "mitch/court:return.6.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.6.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "fa1f86d1"
+ },
  "mitch/court:return.6.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.6.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos.mp3",
   "hash": "97f2119b"
  },
+ "mitch/court:return.6.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.6.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "ed554948"
+ },
+ "mitch/court:return.6.getTheSmoothieShackAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.6.getTheSmoothieShackAndThePizzaParlorFullyBusy.mp3",
+  "hash": "2836fc3f"
+ },
+ "mitch/court:return.6.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.6.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
+  "hash": "b4c2ffe2"
+ },
  "mitch/court:return.6.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.6.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos.mp3",
   "hash": "b3c5fc1a"
+ },
+ "mitch/court:return.6.getTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.6.getTheSmoothieShackFullyBusy.mp3",
+  "hash": "dd680e17"
  },
  "mitch/court:return.6.getTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.6.getTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -1223,6 +1943,10 @@
   "file": "mitch/court__return.7.getAllFourToFourStarsToOpenBensBurritos.mp3",
   "hash": "a63ea1a1"
  },
+ "mitch/court:return.7.getAllSevenFullyBusy": {
+  "file": "mitch/court__return.7.getAllSevenFullyBusy.mp3",
+  "hash": "6e2575df"
+ },
  "mitch/court:return.7.getAllThreeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.7.getAllThreeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "50200e81"
@@ -1231,9 +1955,17 @@
   "file": "mitch/court__return.7.getBensBurritosAndBensSushiFullyBusy.mp3",
   "hash": "0059f904"
  },
+ "mitch/court:return.7.getBensBurritosAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.7.getBensBurritosAndTheBurgerBarFullyBusy.mp3",
+  "hash": "905a69da"
+ },
  "mitch/court:return.7.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.7.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "bddd3df9"
+ },
+ "mitch/court:return.7.getBensBurritosAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.7.getBensBurritosAndTheCafeFullyBusy.mp3",
+  "hash": "2e6fe5db"
  },
  "mitch/court:return.7.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.7.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi.mp3",
@@ -1243,9 +1975,17 @@
   "file": "mitch/court__return.7.getBensBurritosAndTheIceCreamEmporiumFullyBusy.mp3",
   "hash": "64ad8931"
  },
+ "mitch/court:return.7.getBensBurritosAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.7.getBensBurritosAndThePizzaParlorFullyBusy.mp3",
+  "hash": "7880d6ec"
+ },
  "mitch/court:return.7.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.7.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
   "hash": "05dc810f"
+ },
+ "mitch/court:return.7.getBensBurritosAndTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.7.getBensBurritosAndTheSmoothieShackFullyBusy.mp3",
+  "hash": "46fac636"
  },
  "mitch/court:return.7.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.7.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -1271,9 +2011,33 @@
   "file": "mitch/court__return.7.getBensSushiToFiveStarsToOpenTheIceCreamEmporium.mp3",
   "hash": "3fe50894"
  },
+ "mitch/court:return.7.getFiveMoreFullyBusy": {
+  "file": "mitch/court__return.7.getFiveMoreFullyBusy.mp3",
+  "hash": "5d7cc054"
+ },
+ "mitch/court:return.7.getFourMoreFullyBusy": {
+  "file": "mitch/court__return.7.getFourMoreFullyBusy.mp3",
+  "hash": "4edff148"
+ },
  "mitch/court:return.7.getFourMoreToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.7.getFourMoreToFiveStarsToOpenBensSushi.mp3",
   "hash": "9a772b43"
+ },
+ "mitch/court:return.7.getSixMoreFullyBusy": {
+  "file": "mitch/court__return.7.getSixMoreFullyBusy.mp3",
+  "hash": "a3f5301a"
+ },
+ "mitch/court:return.7.getTheBurgerBarAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.7.getTheBurgerBarAndBensSushiFullyBusy.mp3",
+  "hash": "e16f453a"
+ },
+ "mitch/court:return.7.getTheBurgerBarAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.7.getTheBurgerBarAndTheCafeFullyBusy.mp3",
+  "hash": "9ea82d1d"
+ },
+ "mitch/court:return.7.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.7.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "3bd41a20"
  },
  "mitch/court:return.7.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.7.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -1303,6 +2067,18 @@
   "file": "mitch/court__return.7.getTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "09f1d8d1"
  },
+ "mitch/court:return.7.getTheCafeAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.7.getTheCafeAndBensSushiFullyBusy.mp3",
+  "hash": "88921833"
+ },
+ "mitch/court:return.7.getTheCafeAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.7.getTheCafeAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "706d114c"
+ },
+ "mitch/court:return.7.getTheCafeFullyBusy": {
+  "file": "mitch/court__return.7.getTheCafeFullyBusy.mp3",
+  "hash": "f1f462a7"
+ },
  "mitch/court:return.7.getTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.7.getTheCafeToFiveStarsToOpenBensSushi.mp3",
   "hash": "0442956e"
@@ -1323,9 +2099,33 @@
   "file": "mitch/court__return.7.getTheIceCreamEmporiumToFiveStarsForTheBigCourtCelebration.mp3",
   "hash": "41ffef9d"
  },
+ "mitch/court:return.7.getThePizzaParlorAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.7.getThePizzaParlorAndBensSushiFullyBusy.mp3",
+  "hash": "1d6e2710"
+ },
+ "mitch/court:return.7.getThePizzaParlorAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.7.getThePizzaParlorAndTheBurgerBarFullyBusy.mp3",
+  "hash": "3417a9a6"
+ },
+ "mitch/court:return.7.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.7.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
+  "hash": "f3ed8d1d"
+ },
+ "mitch/court:return.7.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos": {
+  "file": "mitch/court__return.7.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
+  "hash": "b15f7001"
+ },
  "mitch/court:return.7.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.7.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "9e0499a9"
+ },
+ "mitch/court:return.7.getThePizzaParlorAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.7.getThePizzaParlorAndTheCafeFullyBusy.mp3",
+  "hash": "60c2105f"
+ },
+ "mitch/court:return.7.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.7.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "6d1b8fd6"
  },
  "mitch/court:return.7.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.7.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -1334,6 +2134,14 @@
  "mitch/court:return.7.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.7.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "90460686"
+ },
+ "mitch/court:return.7.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.7.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "cf900295"
+ },
+ "mitch/court:return.7.getThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.7.getThePizzaParlorFullyBusy.mp3",
+  "hash": "7cabdcc8"
  },
  "mitch/court:return.7.getThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.7.getThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
@@ -1347,6 +2155,14 @@
   "file": "mitch/court__return.7.getThePizzaParlorToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "5bff02c3"
  },
+ "mitch/court:return.7.getTheSmoothieShackAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.7.getTheSmoothieShackAndBensSushiFullyBusy.mp3",
+  "hash": "ef40c526"
+ },
+ "mitch/court:return.7.getTheSmoothieShackAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.7.getTheSmoothieShackAndTheBurgerBarFullyBusy.mp3",
+  "hash": "0d451a68"
+ },
  "mitch/court:return.7.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.7.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "a3c3e763"
@@ -1355,13 +2171,37 @@
   "file": "mitch/court__return.7.getTheSmoothieShackAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
   "hash": "c9842ceb"
  },
+ "mitch/court:return.7.getTheSmoothieShackAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.7.getTheSmoothieShackAndTheCafeFullyBusy.mp3",
+  "hash": "f23c8f81"
+ },
+ "mitch/court:return.7.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.7.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "12e3fdac"
+ },
  "mitch/court:return.7.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.7.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos.mp3",
   "hash": "d9e0938e"
  },
+ "mitch/court:return.7.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.7.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "c8dd130b"
+ },
+ "mitch/court:return.7.getTheSmoothieShackAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.7.getTheSmoothieShackAndThePizzaParlorFullyBusy.mp3",
+  "hash": "edbfe03e"
+ },
+ "mitch/court:return.7.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.7.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
+  "hash": "db29aea5"
+ },
  "mitch/court:return.7.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.7.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos.mp3",
   "hash": "bdb1ebf9"
+ },
+ "mitch/court:return.7.getTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.7.getTheSmoothieShackFullyBusy.mp3",
+  "hash": "e601c60a"
  },
  "mitch/court:return.7.getTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.7.getTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -1391,6 +2231,10 @@
   "file": "mitch/court__return.8.getAllFourToFourStarsToOpenBensBurritos.mp3",
   "hash": "deb7c99a"
  },
+ "mitch/court:return.8.getAllSevenFullyBusy": {
+  "file": "mitch/court__return.8.getAllSevenFullyBusy.mp3",
+  "hash": "6acefd24"
+ },
  "mitch/court:return.8.getAllThreeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.8.getAllThreeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "453d4e4a"
@@ -1399,9 +2243,17 @@
   "file": "mitch/court__return.8.getBensBurritosAndBensSushiFullyBusy.mp3",
   "hash": "c6dbdd3f"
  },
+ "mitch/court:return.8.getBensBurritosAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.8.getBensBurritosAndTheBurgerBarFullyBusy.mp3",
+  "hash": "5bfeb979"
+ },
  "mitch/court:return.8.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.8.getBensBurritosAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "292e7ae2"
+ },
+ "mitch/court:return.8.getBensBurritosAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.8.getBensBurritosAndTheCafeFullyBusy.mp3",
+  "hash": "470b2308"
  },
  "mitch/court:return.8.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.8.getBensBurritosAndTheCafeToFiveStarsToOpenBensSushi.mp3",
@@ -1411,9 +2263,17 @@
   "file": "mitch/court__return.8.getBensBurritosAndTheIceCreamEmporiumFullyBusy.mp3",
   "hash": "7b31df5a"
  },
+ "mitch/court:return.8.getBensBurritosAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.8.getBensBurritosAndThePizzaParlorFullyBusy.mp3",
+  "hash": "a1372757"
+ },
  "mitch/court:return.8.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.8.getBensBurritosAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
   "hash": "b96f1f14"
+ },
+ "mitch/court:return.8.getBensBurritosAndTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.8.getBensBurritosAndTheSmoothieShackFullyBusy.mp3",
+  "hash": "0586ecdd"
  },
  "mitch/court:return.8.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.8.getBensBurritosAndTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",
@@ -1439,9 +2299,33 @@
   "file": "mitch/court__return.8.getBensSushiToFiveStarsToOpenTheIceCreamEmporium.mp3",
   "hash": "6ae4641f"
  },
+ "mitch/court:return.8.getFiveMoreFullyBusy": {
+  "file": "mitch/court__return.8.getFiveMoreFullyBusy.mp3",
+  "hash": "078e1a1f"
+ },
+ "mitch/court:return.8.getFourMoreFullyBusy": {
+  "file": "mitch/court__return.8.getFourMoreFullyBusy.mp3",
+  "hash": "9f67e01b"
+ },
  "mitch/court:return.8.getFourMoreToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.8.getFourMoreToFiveStarsToOpenBensSushi.mp3",
   "hash": "3ef44950"
+ },
+ "mitch/court:return.8.getSixMoreFullyBusy": {
+  "file": "mitch/court__return.8.getSixMoreFullyBusy.mp3",
+  "hash": "816d05b9"
+ },
+ "mitch/court:return.8.getTheBurgerBarAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.8.getTheBurgerBarAndBensSushiFullyBusy.mp3",
+  "hash": "feacb569"
+ },
+ "mitch/court:return.8.getTheBurgerBarAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.8.getTheBurgerBarAndTheCafeFullyBusy.mp3",
+  "hash": "73f0191e"
+ },
+ "mitch/court:return.8.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.8.getTheBurgerBarAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "959ca173"
  },
  "mitch/court:return.8.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.8.getTheBurgerBarAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -1471,6 +2355,18 @@
   "file": "mitch/court__return.8.getTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "3f2f528a"
  },
+ "mitch/court:return.8.getTheCafeAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.8.getTheCafeAndBensSushiFullyBusy.mp3",
+  "hash": "bda0b5c0"
+ },
+ "mitch/court:return.8.getTheCafeAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.8.getTheCafeAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "b2526ac7"
+ },
+ "mitch/court:return.8.getTheCafeFullyBusy": {
+  "file": "mitch/court__return.8.getTheCafeFullyBusy.mp3",
+  "hash": "27bce5cc"
+ },
  "mitch/court:return.8.getTheCafeToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.8.getTheCafeToFiveStarsToOpenBensSushi.mp3",
   "hash": "6d5840f5"
@@ -1491,9 +2387,33 @@
   "file": "mitch/court__return.8.getTheIceCreamEmporiumToFiveStarsForTheBigCourtCelebration.mp3",
   "hash": "ab3ad11e"
  },
+ "mitch/court:return.8.getThePizzaParlorAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.8.getThePizzaParlorAndBensSushiFullyBusy.mp3",
+  "hash": "e6ee6f73"
+ },
+ "mitch/court:return.8.getThePizzaParlorAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.8.getThePizzaParlorAndTheBurgerBarFullyBusy.mp3",
+  "hash": "ccecd06d"
+ },
+ "mitch/court:return.8.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.8.getThePizzaParlorAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
+  "hash": "9a802ade"
+ },
+ "mitch/court:return.8.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos": {
+  "file": "mitch/court__return.8.getThePizzaParlorAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
+  "hash": "5745355a"
+ },
  "mitch/court:return.8.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.8.getThePizzaParlorAndTheBurgerBarToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "33186552"
+ },
+ "mitch/court:return.8.getThePizzaParlorAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.8.getThePizzaParlorAndTheCafeFullyBusy.mp3",
+  "hash": "4f472194"
+ },
+ "mitch/court:return.8.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.8.getThePizzaParlorAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "9e2b84ed"
  },
  "mitch/court:return.8.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.8.getThePizzaParlorAndTheCafeToFourStarsToOpenBensBurritos.mp3",
@@ -1502,6 +2422,14 @@
  "mitch/court:return.8.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack": {
   "file": "mitch/court__return.8.getThePizzaParlorAndTheCafeToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "b90f02cd"
+ },
+ "mitch/court:return.8.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.8.getThePizzaParlorAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "09835136"
+ },
+ "mitch/court:return.8.getThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.8.getThePizzaParlorFullyBusy.mp3",
+  "hash": "5ae99dfb"
  },
  "mitch/court:return.8.getThePizzaParlorToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.8.getThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
@@ -1515,6 +2443,14 @@
   "file": "mitch/court__return.8.getThePizzaParlorToThreeStarsToOpenTheSmoothieShack.mp3",
   "hash": "033b6c00"
  },
+ "mitch/court:return.8.getTheSmoothieShackAndBensSushiFullyBusy": {
+  "file": "mitch/court__return.8.getTheSmoothieShackAndBensSushiFullyBusy.mp3",
+  "hash": "472e21bd"
+ },
+ "mitch/court:return.8.getTheSmoothieShackAndTheBurgerBarFullyBusy": {
+  "file": "mitch/court__return.8.getTheSmoothieShackAndTheBurgerBarFullyBusy.mp3",
+  "hash": "69f4deeb"
+ },
  "mitch/court:return.8.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.8.getTheSmoothieShackAndTheBurgerBarToFiveStarsToOpenBensSushi.mp3",
   "hash": "fe4ea9a0"
@@ -1523,13 +2459,37 @@
   "file": "mitch/court__return.8.getTheSmoothieShackAndTheBurgerBarToFourStarsToOpenBensBurritos.mp3",
   "hash": "160f5588"
  },
+ "mitch/court:return.8.getTheSmoothieShackAndTheCafeFullyBusy": {
+  "file": "mitch/court__return.8.getTheSmoothieShackAndTheCafeFullyBusy.mp3",
+  "hash": "75ece65a"
+ },
+ "mitch/court:return.8.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.8.getTheSmoothieShackAndTheCafeToFiveStarsToOpenBensSushi.mp3",
+  "hash": "396c4247"
+ },
  "mitch/court:return.8.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.8.getTheSmoothieShackAndTheCafeToFourStarsToOpenBensBurritos.mp3",
   "hash": "41044e85"
  },
+ "mitch/court:return.8.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy": {
+  "file": "mitch/court__return.8.getTheSmoothieShackAndTheIceCreamEmporiumFullyBusy.mp3",
+  "hash": "89b82888"
+ },
+ "mitch/court:return.8.getTheSmoothieShackAndThePizzaParlorFullyBusy": {
+  "file": "mitch/court__return.8.getTheSmoothieShackAndThePizzaParlorFullyBusy.mp3",
+  "hash": "2b559805"
+ },
+ "mitch/court:return.8.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi": {
+  "file": "mitch/court__return.8.getTheSmoothieShackAndThePizzaParlorToFiveStarsToOpenBensSushi.mp3",
+  "hash": "8c7b8386"
+ },
  "mitch/court:return.8.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos": {
   "file": "mitch/court__return.8.getTheSmoothieShackAndThePizzaParlorToFourStarsToOpenBensBurritos.mp3",
   "hash": "33502ad2"
+ },
+ "mitch/court:return.8.getTheSmoothieShackFullyBusy": {
+  "file": "mitch/court__return.8.getTheSmoothieShackFullyBusy.mp3",
+  "hash": "010f6f29"
  },
  "mitch/court:return.8.getTheSmoothieShackToFiveStarsToOpenBensSushi": {
   "file": "mitch/court__return.8.getTheSmoothieShackToFiveStarsToOpenBensSushi.mp3",

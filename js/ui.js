@@ -92,8 +92,7 @@
     members.forEach(p => { const m = document.querySelector('.store[data-pack="' + p + '"]'); if (m) m.classList.add('litMember'); });
     litEl = el || null;
     if (el) { el.classList.add('lit'); el.classList.toggle('braked', braked); }
-    // A card's list scrolls where the window is too short for it (a phone held sideways: bb.css): keep the lit item
-    // in view. Nothing moves where the whole list fits.
+    // Bring a new switch selection into view. Manual scrolling leaves the selection alone.
     if (el && el.scrollIntoView && el.closest && el.closest('.card .menu')) el.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     frame();
   }
@@ -104,6 +103,12 @@
     if (document.body.classList.contains('wheelTurning') && litEl.closest && litEl.closest('#wheel')) { f.classList.remove('on'); return; }
     const r = litEl.getBoundingClientRect();
     if (!r.width && !r.height) { f.classList.remove('on'); return; }
+    // The fixed brackets sit outside the scrolling list. Hide them when a swipe or wheel clips the lit row.
+    const menu = litEl.closest && litEl.closest('.card .menu');
+    if (menu) {
+      const bounds = menu.getBoundingClientRect();
+      if (r.top < bounds.top - 1 || r.bottom > bounds.bottom + 1) { f.classList.remove('on'); return; }
+    }
     const pad = 10, w = Math.max(64, r.width + pad * 2), h = Math.max(64, r.height + pad * 2);
     Object.assign(f.style, { left: (r.left + r.width / 2 - w / 2) + 'px', top: (r.top + r.height / 2 - h / 2) + 'px', width: w + 'px', height: h + 'px' });
     f.classList.add('on');
@@ -116,12 +121,12 @@
    *  moving (live, not parked, braked, held, waiting for speech or suspended) but has not moved for a whole interval
    *  and more is given its clock back, the way a press and release would. */
   let movedAt = 0;
-  function keepScanning() {
+  function keepScanning(restartInterval = false) {
     const now = performance.now();
     if (!choice || !choice.active || !isAuto() || !choice.context || !choice.context.items.length) { movedAt = now; return; }
     const st = choice.getState();
     if (st.suspended || st.parked || st.braked || st.held || st.inputHeld || st.waitingForSpeech || down.Space || down.Enter) { movedAt = now; return; }
-    if (now - movedAt < interval() + 1500) return;
+    if (!restartInterval && now - movedAt < interval() + 1500) return;
     movedAt = now;
     choice.setInputHeld(true);
     choice.setInputHeld(false);
@@ -274,6 +279,10 @@
       (card.title ? '<h1>' + esc(card.title) + '</h1>' : '') + (card.sub ? '<p class="sub">' + card.sub + '</p>' : '') +
       (card.html || '') + '<div class="menu' + (card.cols2 ? ' cols2' : '') + '"></div><p class="hint">' + hint() + '</p></div>';
     const menu = ov.querySelector('.menu');
+    // Give the player a full scan interval to tap after scrolling. A switch, speech or brake hold still wins.
+    const scrolling = () => { if (menu.scrollHeight > menu.clientHeight) keepScanning(true); };
+    menu.addEventListener('wheel', scrolling, { passive: true });
+    menu.addEventListener('touchmove', scrolling, { passive: true });
     card.items.forEach(it => {
       const el = document.createElement('div');
       if (it.items) {
