@@ -14,8 +14,8 @@
  *  a part of the court) is entered with enterGroup({wrap:true, backStop:true}).
  *
  *  Every step of the line opens fresh on the blank: the next ingredient is said and Space goes
- *  to the first answer, so a double press never adds or skips the next ingredient too. Choices act on
- *  RELEASE; this file owns the keys, hold-Space-to-scan-backwards and the 5-second Enter hold that also opens
+ *  to the first answer, so a double press never adds or skips the next ingredient too. The Hub owns taps
+ *  and this file handles native releases, hold-Space-to-scan-backwards and the 5-second Enter hold that opens
  *  Pause (inside a restaurant, playouts included; on the court once its scan is live). The Timed clock reads
  *  heldKeys() and stands still while either switch is down (spec 0.7).
  */
@@ -234,7 +234,16 @@
     light(null);
   }
   /** Either switch is down, or the ticket is being read (the Timed clock stands still). */
-  const heldKeys = () => !!(down.Space || down.Enter || locked());
+  const heldKeys = () => !!(down.Space || down.Enter || locked() ||
+    window.NarbeSwitchInput?.isNeutral?.() === false);
+  // A switch started during a locked ticket or playout belongs to that
+  // passage. Consume it here, even if the food choices return before keyup.
+  // Enter with release shortcuts still goes through the native Pause hold.
+  window.NarbeGameTap = {
+    active: code => (locked() || !choice?.active) &&
+      (code === 'Space' || !!window.NarbeSwitchInput?.tapEnabled?.()),
+    identity: () => narration || ctx
+  };
 
   /* ══ menu boards ════════════════════════════════════════════════════════ */
   /** Open a card at -1. opts are the screen's own (a pack, a result...). */
@@ -326,10 +335,14 @@
     card = null; cardName = ''; cardOpts = {};
     if (ctx === 'card') ctx = 'none';
   }
+  const scanKey = () => window.NarbeSwitchInput?.label?.('scan') || 'Space';
+  const selectKey = () => window.NarbeSwitchInput?.label?.('select') || 'Enter';
   function hint() {
     const s = sm(), brake = isAuto() && s && s.getSettings().spaceBrake;
-    return isAuto() ? '<kbd>Enter</kbd> picks the highlighted choice' + (brake ? ' · <kbd>Space</kbd> pauses the scan' : '')
-      : 'Tap <kbd>Space</kbd> = next · hold <kbd>Space</kbd> = back · <kbd>Enter</kbd> = choose';
+    const scan = '<kbd>' + esc(scanKey()) + '</kbd>', select = '<kbd>' + esc(selectKey()) + '</kbd>';
+    const back = window.NarbeSwitchInput?.tapEnabled?.() ? '' : ' · hold ' + scan + ' = back';
+    return isAuto() ? select + ' picks the highlighted choice' + (brake ? ' · ' + scan + ' pauses the scan' : '')
+      : 'Tap ' + scan + ' = next' + back + ' · ' + select + ' = choose';
   }
 
   /* ══ mouse and touch ════════════════════════════════════════════════════ */
@@ -586,7 +599,7 @@
           pick('textSize'),
           setting('graphics-quality', 'Graphics Quality', gValue(), gLabel(), () => { if (gq) gq.cycle(); }, !gq),
           setting('autoScan', 'Auto Scan', auto ? 'On — One Switch' : 'Off — Two Switches',
-            auto ? 'On. One switch. Enter picks the highlighted choice.' : 'Off. Two switches. Space moves, Enter picks.', () => s && s.toggleAutoScan()),
+            auto ? 'On. One switch. ' + selectKey() + ' picks the highlighted choice.' : 'Off. Two switches. ' + scanKey() + ' moves, ' + selectKey() + ' picks.', () => s && s.toggleAutoScan()),
           setting('scanSpeed', 'Scan Speed', s ? s.getScanInterval() / 1000 + ' s' : '2 s', s ? s.getScanInterval() / 1000 + ' seconds' : null, () => s && s.cycleScanSpeed()),
           setting('sfx', 'Sound Effects', onOff(BB.save.get('sfx')), null, () => BB.save.set('sfx', !BB.save.get('sfx'))),
           { id: 'reset', label: 'Reset Progress', icon: '♻️', say: 'Reset progress. Asks first.',
